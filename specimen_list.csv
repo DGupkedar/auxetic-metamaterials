@@ -1,0 +1,11 @@
+file,angle_deg,wall_mm,cell_width_mm,lattice_rel_density,mass_g_TPU,watertight,closed_cells,smallest_opening_mm,note
+R1-01_reentrant_10deg_0.8mm-wall_7.5mm-cell.stl,-10,0.8,7.5,0.224,36.1,True,30,6.05,Taguchi L9 run 1
+R1-02_reentrant_10deg_1.2mm-wall_10.0mm-cell.stl,-10,1.2,10.0,0.25,39.2,True,17,7.93,Taguchi L9 run 2
+R1-03_reentrant_10deg_1.6mm-wall_12.0mm-cell.stl,-10,1.6,12.0,0.286,43.6,True,13,5.9,Taguchi L9 run 3
+R1-04_reentrant_25deg_0.8mm-wall_10.0mm-cell.stl,-25,0.8,10.0,0.213,36.2,True,29,1.33,Taguchi L9 run 4
+R1-05_reentrant_25deg_1.2mm-wall_12.0mm-cell.stl,-25,1.2,12.0,0.252,39.4,True,23,1.44,Taguchi L9 run 5
+R1-06_reentrant_25deg_1.6mm-wall_7.5mm-cell.stl,-25,1.6,7.5,0.499,70.4,True,30,4.24,Taguchi L9 run 6
+R1-07_reentrant_40deg_0.8mm-wall_12.0mm-cell.stl,-40,0.8,12.0,0.203,33.5,True,23,2.66,Taguchi L9 run 7
+R1-08_reentrant_40deg_1.2mm-wall_7.5mm-cell.stl,-40,1.2,7.5,0.431,61.2,True,46,1.18,Taguchi L9 run 8
+R1-09_reentrant_40deg_1.6mm-wall_10.0mm-cell.stl,-40,1.6,10.0,0.428,60.9,True,29,1.58,Taguchi L9 run 9
+CTRL_hexagonal_30deg_2.16mm-wall_10.0mm-cell.stl,30,2.16,10.0,0.309,46.9,True,11,9.92,"Conventional honeycomb control, density matched to L9 mean (0.310)"
